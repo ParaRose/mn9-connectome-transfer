@@ -1,0 +1,24 @@
+{
+  "title": "Code and supporting data for Cross-connectome transfer of a Drosophila spiking feeding model: proofreading stability, reconstruction shifts, and homolog calibration",
+  "upload_type": "dataset",
+  "description": "Simulation and analysis code, S2A verification script, eight archived result files, and nine supplementary files for the V6 submission (v5.0 retained for provenance).",
+  "creators": [
+    {
+      "name": "Peng, Zihao",
+      "orcid": "0009-0009-2608-543X",
+      "affiliation": "The First Clinical Medical College, Wenzhou Medical University"
+    },
+    {
+      "name": "Li, Zhuoye",
+      "orcid": "0009-0001-2244-6551",
+      "affiliation": "College of Biomedicine and Health; College of Life Science and Technology; College of Informatics, Huazhong Agricultural University"
+    }
+  ],
+  "keywords": [
+    "Drosophila",
+    "connectomics",
+    "spiking neural networks",
+    "feeding behavior"
+  ],
+  "version": "v6.0"
+}
